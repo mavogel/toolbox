@@ -39,7 +39,7 @@ RUN f="helm-${HELM_VERSION}-linux-${TARGETARCH}.tar.gz" \
 FROM fetch AS k9s
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=derailed/k9s
-ARG K9S_VERSION=v0.51.0
+ARG K9S_VERSION=v0.60.0
 RUN f="k9s_Linux_${TARGETARCH}.tar.gz" \
  && curl -fsSLO "https://github.com/derailed/k9s/releases/download/${K9S_VERSION}/${f}" \
  && curl -fsSL "https://github.com/derailed/k9s/releases/download/${K9S_VERSION}/checksums.sha256" -o sums \
