@@ -60,7 +60,7 @@ FROM fetch AS crictl
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=kubernetes-sigs/cri-tools
-ARG CRICTL_VERSION=v1.37.0
+ARG CRICTL_VERSION=v1.38.0
 RUN f="crictl-${CRICTL_VERSION}-linux-${TARGETARCH}.tar.gz" \
  && curl -fsSLO "https://github.com/kubernetes-sigs/cri-tools/releases/download/${CRICTL_VERSION}/${f}" \
  && echo "$(curl -fsSL "https://github.com/kubernetes-sigs/cri-tools/releases/download/${CRICTL_VERSION}/${f}.sha256" | awk '{print $1}')  ${f}" > sums \
