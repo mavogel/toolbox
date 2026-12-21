@@ -5,10 +5,10 @@ queue_rules:
       - author=renovate[bot]
       - -label~=(do-not-merge)
       - -label=major
-      - status-success=lint
-      - status-success=pr-title
-      - status-success=build-test (linux/amd64)
-      - status-success=build-test (linux/arm64)
+      - check-success=lint
+      - check-success=pr-title
+      - check-success=build-test (linux/amd64)
+      - check-success=build-test (linux/arm64)
     merge_method: squash
     # Squash merges make the PR title the commit semantic-release sees on main.
     commit_message_format:
@@ -23,9 +23,9 @@ pull_request_rules:
       - author=renovate[bot]
       - -label~=(do-not-merge)
       - -label=major
-      - status-success=lint
-      - status-success=pr-title
-      - status-success=build-test (linux/amd64)
-      - status-success=build-test (linux/arm64)
+      - check-success=lint
+      - check-success=pr-title
+      - check-success=build-test (linux/amd64)
+      - check-success=build-test (linux/arm64)
 merge_queue:
   max_parallel_checks: 1
